@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aosis Electronics — Upgrade Your Tech Lifestyle</title>
+  <meta name="description" content="Aosis Electronics: laptops, smartphones, accessories, gaming gear and smart devices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="brand-name">Aosis<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <span class="user-chip hidden" id="userChip">👤 <span id="userName">Guest</span></span>
+
+        <button class="btn btn-ghost" id="loginBtn" type="button">Log in</button>
+        <button class="btn btn-ghost hidden" id="logoutBtn" type="button">Log out</button>
+
+        <button class="icon-btn" id="cartBtn" type="button" aria-label="Open cart">
+          🛒<span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Free delivery all over Lebanon</p>
+          <h1>Upgrade Your <span class="hl">Tech Lifestyle</span></h1>
+          <p class="lead">
+            Discover laptops, smartphones, accessories, gaming gear, and smart devices
+            with premium quality and great prices.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary">Shop now</a>
+            <a href="#deals" class="btn btn-outline">View deals</a>
+          </div>
+        </div>
+
+        <article class="featured-card" id="featuredCard">
+          <span class="tag">Featured</span>
+          <div class="featured-emoji" aria-hidden="true">💻</div>
+          <h3 class="featured-name">UltraBook Pro X</h3>
+          <p class="featured-desc">Slim, fast and powerful — built for work and study.</p>
+          <div class="featured-foot">
+            <div>
+              <span class="price">$999</span>
+              <span class="old-price">$1199</span>
+            </div>
+            <button class="btn btn-primary btn-sm" id="featuredAdd" type="button">Add to cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title">Why shop with us</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🚚</span>
+            <h3>Fast delivery</h3>
+            <p>Orders leave the warehouse the same day and arrive within 48 hours.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🛡️</span>
+            <h3>2-year warranty</h3>
+            <p>Every device is covered, with repairs handled in our own service centre.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🔒</span>
+            <h3>Secure payment</h3>
+            <p>Card, cash on delivery or bank transfer — all encrypted end to end.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">💬</span>
+            <h3>Support 24/7</h3>
+            <p>Talk to a real technician any day of the week, before and after you buy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <h2 class="section-title">Our products</h2>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <span aria-hidden="true">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search for a product..." aria-label="Search products">
+          </div>
+
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="default">Default sort</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A - Z</option>
+          </select>
+        </div>
+
+        <div class="categories" id="categoryBar"></div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <p class="empty-msg hidden" id="emptyMsg">No product matches your search.</p>
+      </div>
+    </section>
+
+    <section class="section deals" id="deals">
+      <div class="container deals-inner">
+        <div class="deals-copy">
+          <p class="eyebrow light">Limited offer</p>
+          <h2>Save up to 30% on selected electronics</h2>
+          <p class="lead light">
+            Laptops, headphones and gaming gear are discounted until the timer runs out.
+            Prices go back up automatically.
+          </p>
+          <a href="#products" class="btn btn-accent">Shop the deals</a>
+        </div>
+
+        <div class="countdown" id="countdown">
+          <div class="count-box"><strong id="days">00</strong><span>Days</span></div>
+          <div class="count-box"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="count-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div class="count-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-inner">
+        <div>
+          <h2 class="section-title left">About Aosis</h2>
+          <p class="about-text">
+            Aosis Electronics started as one small repair counter and grew into a shop
+            that people trust for real advice, not sales talk. We test every device we
+            sell, we tell you when a cheaper model is enough, and we stay reachable
+            long after the box is opened.
+          </p>
+          <p class="about-text">
+            Today we ship across the country, and the same technicians who build our
+            gaming rigs are the ones who answer the phone.
+          </p>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><strong>5K+</strong><span>Happy customers</span></div>
+          <div class="stat"><strong>300+</strong><span>Products</span></div>
+          <div class="stat"><strong>24/7</strong><span>Support</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section-title">What customers say</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="stars" aria-label="5 out of 5">⭐⭐⭐⭐⭐</p>
+            <p>Ordered a laptop at night and it arrived the next afternoon. They even called to check the setup went fine.</p>
+            <p class="reviewer">— Rana K.</p>
+          </article>
+          <article class="review-card">
+            <p class="stars" aria-label="5 out of 5">⭐⭐⭐⭐⭐</p>
+            <p>They talked me out of the expensive model and sold me the one I actually needed. That is why I came back.</p>
+            <p class="reviewer">— Marwan D.</p>
+          </article>
+          <article class="review-card">
+            <p class="stars" aria-label="4 out of 5">⭐⭐⭐⭐</p>
+            <p>The headphones had a small defect and the replacement was ready in two days, no arguments.</p>
+            <p class="reviewer">— Lynn A.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2 class="section-title left">Get in touch</h2>
+          <p class="about-text">
+            Questions about an order, a repair or a product you cannot find?
+            Write to us and we answer the same day.
+          </p>
+          <ul class="contact-list">
+            <li>📍 Main street, Beirut</li>
+            <li>📞 +961 70 000 000</li>
+            <li>✉️ support@aosis.com</li>
+          </ul>
+        </div>
+
+        <form class="card form" id="contactForm" novalidate>
+          <label for="contactName">Full name</label>
+          <input type="text" id="contactName" placeholder="Your name">
+
+          <label for="contactEmail">Email</label>
+          <input type="text" id="contactEmail" placeholder="you@example.com">
+
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="4" placeholder="How can we help?"></textarea>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-msg" id="contactMsg"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Deals before everyone else</h2>
+          <p>One email a week with the discounts we actually think are worth it.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="text" id="newsletterEmail" placeholder="Enter your email" aria-label="Email for newsletter">
+          <button type="submit" class="btn btn-accent">Subscribe</button>
+        </form>
+        <p class="form-msg light" id="newsletterMsg"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">⚡</span>
+          <span class="brand-name">Aosis<span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-text">
+          Electronics chosen and tested by people who use them. Fair prices,
+          honest advice, real support.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick links</h4>
+        <ul class="footer-links">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#deals">Deals</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Categories</h4>
+        <ul class="footer-links" id="footerCategories"></ul>
+      </div>
+
+      <div>
+        <h4>Follow us</h4>
+        <p class="footer-text">Facebook · Instagram · TikTok · WhatsApp</p>
+        <p class="footer-text">Open every day, 9:00 — 20:00</p>
+      </div>
+    </div>
+
+    <p class="copyright">© <span id="year"></span> Aosis Electronics. Student project.</p>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your cart</h3>
+      <button class="icon-btn" id="closeCart" type="button" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn-primary full" id="checkoutBtn" type="button">Checkout</button>
+      <button class="btn btn-outline full" id="clearCartBtn" type="button">Clear cart</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="icon-btn modal-close" id="closeProductModal" type="button" aria-label="Close">✕</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="authModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="icon-btn modal-close" id="closeAuthModal" type="button" aria-label="Close">✕</button>
+
+      <div class="tabs">
+        <button class="tab active" id="loginTab" type="button">Log in</button>
+        <button class="tab" id="signupTab" type="button">Sign up</button>
+      </div>
+
+      <form class="form" id="loginForm" novalidate>
+        <label for="loginEmail">Email</label>
+        <input type="text" id="loginEmail" placeholder="admin@gmail.com">
+
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="123456">
+
+        <button type="submit" class="btn btn-primary full">Log in</button>
+        <p class="form-msg" id="loginMsg"></p>
+        <p class="hint">Demo account — admin@gmail.com / 123456</p>
+      </form>
+
+      <form class="form hidden" id="signupForm" novalidate>
+        <label for="signupName">Full name</label>
+        <input type="text" id="signupName" placeholder="Your name">
+
+        <label for="signupEmail">Email</label>
+        <input type="text" id="signupEmail" placeholder="you@example.com">
+
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" placeholder="At least 6 characters">
+
+        <button type="submit" class="btn btn-primary full">Create account</button>
+        <p class="form-msg" id="signupMsg"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
